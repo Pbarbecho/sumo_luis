@@ -1,0 +1,1 @@
+mapas/osm_bbox.osm filter=lfs diff=lfs merge=lfs -text
